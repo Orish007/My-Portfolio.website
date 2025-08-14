@@ -1,5 +1,6 @@
 import { useIntersectionObserver } from '@/hooks/use-intersection-observer';
 import { Button } from '@/components/ui/button';
+import heroPortrait from '@assets/hero-portrait_1755178968962.jpg';
 
 const FloatingParticles = () => {
   const particles = [
@@ -99,7 +100,7 @@ export function HeroSection() {
             }`}
           >
             <img
-              src="/attached_assets/hero-portrait_1755178968962.jpg"
+              src={heroPortrait}
               alt="Orish Khan professional portrait"
               className="w-80 h-80 md:w-96 md:h-96 rounded-full object-cover shadow-2xl border-4 border-white/20"
               data-testid="img-portrait"
