@@ -61,7 +61,7 @@ export function HeroSection() {
               <span className="text-white" data-testid="first-name">Orish Khan</span>
             </h1>
             <h2 
-              className="text-xl md:text-2xl text-gray-200 mb-6 font-light whitespace-nowrap"
+              className="text-xl md:text-2xl text-gray-200 mb-6 font-light"
               data-testid="title"
             >
               Computer Science Student | Aspiring Software Developer
