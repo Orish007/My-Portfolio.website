@@ -57,22 +57,22 @@ export function HeroSection() {
             }`}
           >
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-4 leading-tight">
-              <span className="text-white" data-testid="first-name">Alex</span>
+              <span className="text-white" data-testid="first-name">Orish</span>
               <br />
-              <span className="text-medium-gray" data-testid="last-name">Thompson</span>
+              <span className="text-gray-200" data-testid="last-name">Khan</span>
             </h1>
             <h2 
-              className="text-xl md:text-2xl text-medium-gray mb-6 font-light"
+              className="text-xl md:text-2xl text-gray-200 mb-6 font-light"
               data-testid="title"
             >
-              Full Stack Developer
+              Computer Science Student | Aspiring Software Developer
             </h2>
             <p 
-              className="text-lg text-gray-300 mb-8 max-w-lg leading-relaxed"
+              className="text-lg text-gray-300 mb-8 max-w-2xl leading-relaxed"
               data-testid="tagline"
             >
-              Crafting digital experiences with modern technologies and creative problem-solving. 
-              Passionate about clean code and innovative solutions.
+              Passionate about building scalable software solutions, solving complex problems with Java & DSA, 
+              and creating impactful web applications.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
@@ -88,7 +88,7 @@ export function HeroSection() {
                 className="border-2 border-white text-white px-8 py-3 font-semibold hover:bg-white hover:text-black transition-all duration-300"
                 data-testid="button-projects"
               >
-                View My Work
+                View My Projects
               </Button>
             </div>
           </div>
@@ -99,8 +99,8 @@ export function HeroSection() {
             }`}
           >
             <img
-              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=800"
-              alt="Alex Thompson professional portrait"
+              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=800"
+              alt="Orish Khan professional portrait"
               className="w-80 h-80 md:w-96 md:h-96 rounded-full object-cover shadow-2xl border-4 border-white/20"
               data-testid="img-portrait"
             />

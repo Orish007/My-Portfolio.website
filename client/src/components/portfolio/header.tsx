@@ -20,9 +20,9 @@ export function Header() {
   ];
 
   const socialLinks = [
-    { href: 'https://linkedin.com/in/alexthompson', icon: SiLinkedin, label: 'LinkedIn' },
-    { href: 'https://github.com/alexthompson', icon: SiGithub, label: 'GitHub' },
-    { href: 'https://instagram.com/alexthompson', icon: SiInstagram, label: 'Instagram' },
+    { href: 'https://linkedin.com/in/orishkhan007/', icon: SiLinkedin, label: 'LinkedIn' },
+    { href: 'https://github.com/Orish007', icon: SiGithub, label: 'GitHub' },
+    { href: 'https://instagram.com/orishkhan007', icon: SiInstagram, label: 'Instagram' },
   ];
 
   const handleNavClick = (href: string) => {
@@ -45,7 +45,7 @@ export function Header() {
         <nav className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <div className="text-2xl font-bold" data-testid="logo">
-              AT
+              OK
             </div>
             
             {/* Desktop Navigation */}

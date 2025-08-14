@@ -3,16 +3,16 @@ import { useEffect, useState } from 'react';
 import { SiJavascript, SiReact, SiNodedotjs, SiAmazon } from 'react-icons/si';
 
 const skillsData = [
-  { name: 'Frontend Development', percentage: 95 },
-  { name: 'Backend Development', percentage: 90 },
-  { name: 'Cloud & DevOps', percentage: 85 },
+  { name: 'Java & DSA', percentage: 90 },
+  { name: 'Web Development', percentage: 85 },
+  { name: 'Database Management', percentage: 80 },
 ];
 
 const techStackData = [
-  { icon: SiJavascript, name: 'JavaScript', tech: 'ES6+, TypeScript', color: 'text-yellow-500' },
-  { icon: SiReact, name: 'React', tech: 'Redux, Next.js', color: 'text-blue-500' },
-  { icon: SiNodedotjs, name: 'Node.js', tech: 'Express, MongoDB', color: 'text-green-500' },
-  { icon: SiAmazon, name: 'AWS', tech: 'EC2, Lambda, S3', color: 'text-orange-500' },
+  { icon: SiJavascript, name: 'JavaScript', tech: 'HTML, CSS, ES6+', color: 'text-yellow-500' },
+  { icon: SiReact, name: 'Java', tech: 'JDBC, Servlets', color: 'text-orange-600' },
+  { icon: SiNodedotjs, name: 'Database', tech: 'MySQL, SQL', color: 'text-blue-600' },
+  { icon: SiAmazon, name: 'AI/ML', tech: 'Python, Computer Vision', color: 'text-purple-500' },
 ];
 
 export function AboutSection() {
@@ -52,14 +52,14 @@ export function AboutSection() {
               About Me
             </h2>
             <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed" data-testid="about-description-1">
-              I'm a passionate full stack developer with over 5 years of experience creating digital solutions 
-              that make a difference. My journey began with a Computer Science degree and has evolved through 
-              working with startups and established companies.
+              Computer Science student and aspiring software developer passionate about building scalable web applications, 
+              solving complex problems with Java and Data Structures, and working with databases. Currently exploring 
+              full-stack development using HTML, CSS, JavaScript, JDBC, and MySQL.
             </p>
             <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed" data-testid="about-description-2">
-              I specialize in React, Node.js, and cloud architecture, but I'm always excited to learn new 
-              technologies and tackle challenging problems. When I'm not coding, you'll find me contributing 
-              to open source projects or mentoring junior developers.
+              Gaining exposure to AI concepts through academic projects and internships. Active community participant, 
+              organizing and coordinating technical events, hackathons, and cultural programs while building practical 
+              software solutions.
             </p>
 
             {/* Skills Progress Bars */}

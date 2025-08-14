@@ -1,6 +1,6 @@
 # Overview
 
-This is a modern, minimalist portfolio website built with React and TypeScript. The application showcases a developer's professional profile with sections for hero introduction, about me, projects, experience, awards, and contact information. The portfolio features a sleek black, grey, and gradient color scheme with professional typography and smooth animations.
+This is a modern, minimalist portfolio website built with React and TypeScript for Orish Khan, a Computer Science student and aspiring software developer. The application showcases his professional profile with sections for hero introduction, about me, projects, experience, awards, and contact information. The portfolio features a blue-purple gradient hero background with professional typography and smooth animations.
 
 # User Preferences
 

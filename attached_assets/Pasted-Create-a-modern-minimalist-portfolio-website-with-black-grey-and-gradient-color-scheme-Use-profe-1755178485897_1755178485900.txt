@@ -1,0 +1,47 @@
+Create a modern, minimalist portfolio website with black, grey, and gradient color scheme. Use professional sans-serif fonts with proper hierarchy and clean typography.
+
+REQUIRED SECTIONS:
+1. Hero Section – Name: Orish Khan, Title: Computer Science Student | Aspiring Software Developer, Tagline: "Passionate about building scalable software solutions, solving complex problems with Java & DSA, and creating impactful web applications". Use hero-portrait.jpg image on the right side. Background should have a blue-purple gradient with subtle floating particle effects to give a modern tech feel. Include a call-to-action button below tagline saying “View My Projects” linking to the projects section.
+
+2. Computer Science student and aspiring software developer passionate about building scalable web applications, solving complex problems with Java and Data Structures, and working with databases. Currently exploring full-stack development using HTML, CSS, JavaScript, JDBC, and MySQL, while also gaining exposure to AI concepts through academic projects and internships. Active community participant, organizing and coordinating technical events, hackathons, and cultural programs.
+
+3. Projects Section - Feature project-showcase.jpg prominently. Add grid layout with hover effects for coding profiles: GitHub (https://github.com/Orish007), LeetCode(https://leetcode.com/u/OrishKhan007/).
+
+4. AI Intern – Tech Saksham Program (Edunet Foundation) (Dec 2024 – Feb 2025): Gained hands-on experience in AI, machine learning, and computer vision. Built an AI-based image classification model achieving ~85% accuracy and explored real-time data processing workflows.
+Team Coordinator – Smart India Hackathon 2024 & College Events (2024): Led coordination and management for multiple technical and cultural events, ensuring smooth execution and active participation.
+Academic Projects: Developed the Canteen Management System to reduce queue crowding using HTML, CSS, JDBC, Servlets, and MySQL. Built a Personal Portfolio Website showcasing skills, achievements, and projects using HTML, CSS, and JavaScript.
+
+5. Awards & Achievements Section –
+
+Solved 100+ coding problems on LeetCode in Data Structures, SQL, and Python, demonstrating strong problem-solving skills.
+Received University Award for Best Project for the Canteen Management System.
+Certified in Python (Basic) and Problem Solving (Basic) by HackerRank.
+Completed Front End Web Development course from Reliance Foundation Skilling Academy.
+Earned Career Essentials in Software Development certification by LinkedIn & Microsoft.
+
+6. Contact Section - Email: ujaifk491@gmail.com, Business: 0112CS221090@gmail.com. Clean contact form with floating labels.
+
+DESIGN REQUIREMENTS:
+- Color palette: Deep black, charcoal, slate gray, light gray, white
+- Gradients: Black to dark gray for hero, subtle gray for cards
+- Typography: Inter or Poppins font family with weights 300-700
+- Responsive design: Mobile-first approach with proper breakpoints
+- Light/dark mode toggle with smooth transitions
+- Social media links in header and footer: LinkedIn (linkedin.com/in/orishkhan007/), Instagram (500+ followers), GitHub (github.com/Orish007)
+
+ANIMATIONS & EFFECTS:
+- Scroll animations with Intersection Observer
+- Floating background elements
+- Smooth hover transitions on buttons and cards
+- Loading states and micro-interactions
+- Cursor effects and scroll progress indicator
+
+TECHNICAL SPECS:
+- Semantic HTML with proper accessibility
+- CSS Grid/Flexbox for layouts
+- WebP images with lazy loading
+- Smooth scrolling navigation
+- Fixed header with blur effect
+- Mobile hamburger menu
+
+Make it professional, elegant, and performance-optimized with excellent user experience.
