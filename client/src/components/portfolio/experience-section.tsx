@@ -37,17 +37,6 @@ const experiences: Experience[] = [
     companyInitials: 'SIH',
     gradient: 'from-green-500 to-teal-600',
   },
-  {
-    id: '3',
-    title: 'Computer Science Student',
-    company: 'University',
-    duration: '2022 - Present',
-    location: 'India',
-    description: 'Pursuing Computer Science degree with focus on software development, data structures, algorithms, and database management. Completed projects in web development and AI/ML.',
-    technologies: ['Java', 'HTML', 'CSS', 'JavaScript', 'MySQL', 'Python'],
-    companyInitials: 'CS',
-    gradient: 'from-purple-500 to-pink-600',
-  },
 ];
 
 export function ExperienceSection() {

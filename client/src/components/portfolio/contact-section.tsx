@@ -39,7 +39,6 @@ const socialLinks = [
   { href: 'https://linkedin.com/in/orishkhan007/', icon: SiLinkedin, label: 'LinkedIn', color: 'bg-blue-600 hover:bg-blue-700' },
   { href: 'https://github.com/Orish007', icon: SiGithub, label: 'GitHub', color: 'bg-gray-800 hover:bg-gray-900' },
   { href: 'https://instagram.com/orishkhan007', icon: SiInstagram, label: 'Instagram', color: 'bg-gradient-to-br from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700' },
-  { href: 'https://leetcode.com/u/OrishKhan007/', icon: SiX, label: 'LeetCode', color: 'bg-orange-500 hover:bg-orange-600' },
 ];
 
 export function ContactSection() {

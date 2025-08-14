@@ -4,7 +4,6 @@ const socialLinks = [
   { href: 'https://linkedin.com/in/orishkhan007/', icon: SiLinkedin, label: 'LinkedIn' },
   { href: 'https://github.com/Orish007', icon: SiGithub, label: 'GitHub' },
   { href: 'https://instagram.com/orishkhan007', icon: SiInstagram, label: 'Instagram' },
-  { href: 'https://leetcode.com/u/OrishKhan007/', icon: SiX, label: 'LeetCode' },
 ];
 
 export function Footer() {

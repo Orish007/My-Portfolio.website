@@ -99,7 +99,7 @@ export function HeroSection() {
             }`}
           >
             <img
-              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=800"
+              src="/attached_assets/hero-portrait_1755178968962.jpg"
               alt="Orish Khan professional portrait"
               className="w-80 h-80 md:w-96 md:h-96 rounded-full object-cover shadow-2xl border-4 border-white/20"
               data-testid="img-portrait"

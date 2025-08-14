@@ -120,11 +120,11 @@
   }
 
   .gradient-hero {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #000000 100%);
   }
 
   .dark .gradient-hero {
-    background: linear-gradient(135deg, #2d1b69 0%, #11998e 100%);
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #000000 100%);
   }
 
   .floating-input:focus + .floating-label,

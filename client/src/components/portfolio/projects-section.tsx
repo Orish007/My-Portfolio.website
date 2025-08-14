@@ -34,17 +34,6 @@ const projects: Project[] = [
   },
   {
     id: '2',
-    title: 'AI Image Classification Model',
-    description: 'Built an AI-based image classification model achieving ~85% accuracy during AI internship at Tech Saksham Program. Explored real-time data processing workflows and computer vision techniques.',
-    categories: ['fullstack'],
-    tags: ['Python', 'AI/ML', 'Computer Vision'],
-    demoUrl: 'https://github.com/Orish007',
-    githubUrl: 'https://github.com/Orish007',
-    gradient: 'from-purple-500 to-blue-600',
-    icon: 'brain',
-  },
-  {
-    id: '3',
     title: 'Personal Portfolio Website',
     description: 'A modern, responsive portfolio website showcasing skills, achievements, and projects using HTML, CSS, and JavaScript with smooth animations and dark/light mode.',
     categories: ['web'],
@@ -53,17 +42,6 @@ const projects: Project[] = [
     githubUrl: 'https://github.com/Orish007',
     gradient: 'from-green-500 to-teal-600',
     icon: 'code',
-  },
-  {
-    id: '4',
-    title: 'LeetCode Problem Solving',
-    description: 'Solved 100+ coding problems on LeetCode in Data Structures, SQL, and Python, demonstrating strong problem-solving skills and algorithmic thinking.',
-    categories: ['fullstack'],
-    tags: ['Java', 'Python', 'DSA', 'SQL'],
-    demoUrl: 'https://leetcode.com/u/OrishKhan007/',
-    githubUrl: 'https://github.com/Orish007',
-    gradient: 'from-orange-500 to-red-600',
-    icon: 'code-branch',
   },
 ];
 

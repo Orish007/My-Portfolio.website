@@ -12,7 +12,6 @@ const techStackData = [
   { icon: SiJavascript, name: 'JavaScript', tech: 'HTML, CSS, ES6+', color: 'text-yellow-500' },
   { icon: SiReact, name: 'Java', tech: 'JDBC, Servlets', color: 'text-orange-600' },
   { icon: SiNodedotjs, name: 'Database', tech: 'MySQL, SQL', color: 'text-blue-600' },
-  { icon: SiAmazon, name: 'AI/ML', tech: 'Python, Computer Vision', color: 'text-purple-500' },
 ];
 
 export function AboutSection() {
