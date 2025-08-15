@@ -2,7 +2,7 @@
 
 🚀 **Overview**
 This is my personal portfolio website, designed to showcase my skills, projects, achievements, and professional journey in tech.  
-Built using **HTML**, **CSS**, and **JavaScript**, it provides a responsive and modern interface with smooth animations and a clean layout.
+Built using **React**, **Tailwind CSS**, and **Node.js with Express**, it provides a responsive and modern interface with smooth animations and a clean layout.
 
 🌐 **Live Demo**: [Portfolio Website](https://Orish007.github.io/My-Portfolio.website/)
 
@@ -19,10 +19,10 @@ Built using **HTML**, **CSS**, and **JavaScript**, it provides a responsive and 
 ---
 
 ## 🛠️ Technologies Used
-- HTML5
-- CSS3 (Flexbox, Grid, Animations)
-- JavaScript (DOM manipulation, Particle effects)
-- GitHub Pages for hosting
+- React
+- Tailwind CSS (Flexbox, Grid, Animations)
+- Node.js (DOM manipulation, Particle effects)
+- GitHub Pages for hosting & Vercel
 
 ---
 
